@@ -1,4 +1,5 @@
 # Análise da Copa Libertadores (2017-2022)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/matheusfrazao04tech/analise-libertadores/blob/main/analise_libertadores.ipynb)
 
 Análise de 752 partidas da Copa Libertadores com Python e Pandas: vantagem de jogar em casa, gols por fase e um teste da hipótese de que a altitude dificulta a vida de times visitantes.
 
