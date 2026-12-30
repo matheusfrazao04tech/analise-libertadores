@@ -25,6 +25,9 @@ O notebook baixa o arquivo automaticamente com `kagglehub`. O arquivo original n
 
 **Hipótese da altitude.** Olhando times brasileiros e argentinos jogando como visitantes em outros países (203 jogos, 91 vitórias, 44,8%), nenhum país se distingue da média quando se considera a margem de erro. Bolívia (40,9%), Colômbia (43,3%) e Equador (45,7%) ficam todos dentro da faixa de erro. Não encontrei evidência de efeito de altitude, mas a amostra é pequena (15 a 35 jogos por país), então isso não prova que ele não existe.
 
+![Vitórias de visitantes brasileiros e argentinos por país](images/libertadores_visitantes_por_pais.png)
+![Média de gols por fase](images/libertadores_gols_por_partida.png)
+
 ## Limitações
 
 - Com poucos jogos por país, as diferenças entre eles podem ser acaso
